@@ -10,7 +10,7 @@ Recordings & script
   → TakeSift (compare takes, flag changed words)
   → Selected takes (cut-list v2 JSON)
   → CueFold (retime subtitles & review notes, check QA)
-  → SRT / WebVTT / FFmpeg / Resolve marker EDL (beta)
+  → SRT / WebVTT / FFmpeg / Resolve marker EDL
 
 Rendered audio / video
   → MixLog (LUFS, true peak, clipping, near-silence, SHA-256)
