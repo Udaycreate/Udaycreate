@@ -19,12 +19,12 @@ Rendered audio / video
 
 ## Open-source projects
 
-### [TakeSift](https://github.com/Udaycreate/takesift) — `v0.3.1`
-Match scripts to repeated takes across multiple recordings using timed captions (SRT/WebVTT). Flags changed numbers, negations, fillers, and false starts, supports safe batch relinking and export filename collision guards, and runs offline in the browser with zero dependencies.
+### [TakeSift](https://github.com/Udaycreate/takesift) — `v0.3.2`
+Match scripts to repeated takes across multiple recordings using timed captions (SRT/WebVTT). Flags changed numbers, negations, fillers, and false starts, supports safe batch relinking, export filename collision guards, and Resolve 21.2-verified FCPXML 1.9 `<media-rep>` export — all offline in the browser with zero dependencies.
 - [Download latest `TakeSift.html`](https://github.com/Udaycreate/takesift/releases/latest/download/TakeSift.html) · [Try in your browser](https://udaycreate.github.io/takesift/#takesift)
 
-### [CueFold](https://github.com/Udaycreate/cuefold) — `v0.3.0`
-Retime video review notes and subtitles after cuts, TakeSift v2 multi-recording cut lists, and LosslessCut / FFmpeg keep-list CSVs. Includes WebVTT and SRT import/export, review markers mode, and non-blocking subtitle readability QA checks as both an offline browser app and a zero-dependency Node.js CLI.
+### [CueFold](https://github.com/Udaycreate/cuefold) — `v0.3.1`
+Retime video review notes and subtitles after cuts, TakeSift v2 multi-recording cut lists, and LosslessCut / FFmpeg keep-list CSVs. Includes WebVTT and SRT import/export, Resolve 21.2-verified marker EDL, and grapheme-aware subtitle readability QA checks (Hindi/Devanagari & English) as both an offline browser app and a zero-dependency Node.js CLI.
 - [Download latest `CueFold.html`](https://github.com/Udaycreate/cuefold/releases/latest/download/CueFold.html) · [Try in your browser](https://udaycreate.github.io/takesift/#cuefold)
 
 ### [MixLog](https://github.com/Udaycreate/mixlog) — `v0.1.0`
