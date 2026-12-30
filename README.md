@@ -19,8 +19,8 @@ Rendered audio / video (single or folder batch)
 
 ## Open-source projects
 
-### [TakeSift](https://github.com/Udaycreate/takesift) — `v0.3.2`
-Match scripts to repeated takes across multiple recordings using timed captions (SRT/WebVTT). Flags changed numbers, negations, fillers, and false starts, supports safe batch relinking, export filename collision guards, and Resolve 21.2-verified FCPXML 1.9 `<media-rep>` export — all offline in the browser with zero dependencies.
+### [TakeSift](https://github.com/Udaycreate/takesift) — `v0.4.0`
+Match scripts to repeated takes across multiple recordings using timed captions (SRT/WebVTT). Flags changed numbers, negations, fillers, and false starts, supports safe batch relinking, export filename collision guards, and Resolve 21.2-verified FCPXML 1.9 `<media-rep>` export — all offline in the browser with zero dependencies. Includes an optional `faster-whisper` CLI companion (`tools/transcribe_local.py`) to generate matching local SRT/WebVTT sidecars from raw recordings.
 - [Download latest `TakeSift.html`](https://github.com/Udaycreate/takesift/releases/latest/download/TakeSift.html) · [Try in your browser](https://udaycreate.github.io/takesift/#takesift)
 
 ### [CueFold](https://github.com/Udaycreate/cuefold) — `v0.3.1`
